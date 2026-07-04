@@ -1,0 +1,3 @@
+wwwroot\uploads\3f9aaa89-1c66-4e7f-a9bc-ba26d628e689.jpg
+wwwroot\uploads\b1da054e-31f5-4971-9710-4bc488b8efaa.jpg
+wwwroot\uploads\d23a3e64-fa90-4558-aa9e-208f86df0780.pdf

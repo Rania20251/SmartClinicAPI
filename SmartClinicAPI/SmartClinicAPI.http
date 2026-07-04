@@ -1,0 +1,6 @@
+@SmartClinicAPI_HostAddress = http://localhost:5117
+
+GET {{SmartClinicAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
